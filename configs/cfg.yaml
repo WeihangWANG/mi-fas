@@ -1,0 +1,6 @@
+MODEL:
+  TYPE: vit
+  NAME: FFDFDCP_motivated3
+  BACKBONE: vit_base_patch16_224.augreg_in21k
+  PRETRAINED: vit.bin
+  DROP_PATH_RATE: 0.2
